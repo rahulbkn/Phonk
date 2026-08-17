@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "trap_phonk_heavy",
+  "name": "Trap Phonk Heavy",
+  "author": "you",
+  "description": "808-heavy trap phonk with booming sub-bass, crisp snare snaps, and tight hi-hat flicker. Built for tracks where the low end dominates and every 808 hit feels like a hammer.",
+  "category": "phonk",
+  "tags": [
+    "trap",
+    "808",
+    "sub-bass",
+    "snappy",
+    "heavy"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "high",
+  "colors": {
+    "background": "#050508",
+    "primary": "#00ff87",
+    "secondary": "#60efff",
+    "accent": "#0061ff"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.7,
+      "zoomStrength": 0.35,
+      "glowStrength": 0.8,
+      "shakeStrength": 0.7,
+      "distortionStrength": 0.6
+    },
+    "bass": {
+      "flashStrength": 0.6,
+      "zoomStrength": 0.3,
+      "glowStrength": 0.7,
+      "shakeStrength": 0.6,
+      "pulseStrength": 0.8
+    },
+    "kick": {
+      "flashStrength": 0.8,
+      "zoomStrength": 0.25,
+      "shakeStrength": 0.9,
+      "impactStrength": 0.9
+    },
+    "snare": {
+      "flashStrength": 0.6,
+      "glitchStrength": 0.3,
+      "shakeStrength": 0.5,
+      "chromaticStrength": 0.4
+    },
+    "hihat": {
+      "grainStrength": 0.25,
+      "flickerStrength": 0.3,
+      "glitchStrength": 0.2,
+      "motionStrength": 0.3
+    },
+    "vocal": {
+      "glowStrength": 0.25,
+      "waveStrength": 0.15,
+      "distortionStrength": 0.3
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.8,
+    "attack": 0.03,
+    "release": 0.2,
+    "smoothing": 0.15
+  },
+  "effects": [
+    {
+      "type": "gradient_background",
+      "enabled": true,
+      "speed": 0.08,
+      "opacity": 0.8
+    },
+    {
+      "type": "bass_pulse",
+      "enabled": true,
+      "strength": 0.9,
+      "scale": 1.18,
+      "decay": 0.75,
+      "smoothing": 0.12
+    },
+    {
+      "type": "beat_pulse",
+      "enabled": true,
+      "strength": 0.75,
+      "scale": 1.12,
+      "decay": 0.7
+    },
+    {
+      "type": "camera_shake",
+      "enabled": true,
+      "strength": 0.8,
+      "decay": 0.65,
+      "smoothing": 0.1
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.7,
+      "scale": 1.08,
+      "decay": 0.7
+    },
+    {
+      "type": "flash",
+      "enabled": true,
+      "strength": 0.6,
+      "decay": 0.5,
+      "color": "#00ff87"
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.2,
+      "speed": 0.7
+    }
+  ],
+  "camera": {
+    "zoom": 0.45,
+    "shake": 0.8,
+    "rotation": 0.1,
+    "motionBlur": 0.25,
+    "chromaticAberration": 0.2
+  },
+  "overlays": {
+    "vignette": 0.4,
+    "grain": 0.2,
+    "scanlines": 0.08,
+    "dust": 0.1,
+    "lightLeaks": 0.15
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 16000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/trap_phonk_heavy.png"
+}

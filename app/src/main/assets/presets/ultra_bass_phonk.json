@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "ultra_bass_phonk",
+  "name": "Ultra Bass Phonk",
+  "author": "you",
+  "description": "Sub-bass focused phonk with earth-shaking low-end reactions, massive zoom pulses, and deep glow. Designed for tracks where the bass is the only instrument that matters.",
+  "category": "phonk",
+  "tags": [
+    "ultra-bass",
+    "sub-bass",
+    "rumble",
+    "heavy",
+    "shake"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "high",
+  "colors": {
+    "background": "#020205",
+    "primary": "#1a0b2e",
+    "secondary": "#4b0082",
+    "accent": "#8a2be2"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.8,
+      "zoomStrength": 0.4,
+      "glowStrength": 0.9,
+      "shakeStrength": 0.95,
+      "distortionStrength": 0.7
+    },
+    "bass": {
+      "flashStrength": 0.7,
+      "zoomStrength": 0.45,
+      "glowStrength": 0.9,
+      "shakeStrength": 0.9,
+      "pulseStrength": 0.95
+    },
+    "kick": {
+      "flashStrength": 0.8,
+      "zoomStrength": 0.3,
+      "shakeStrength": 1.0,
+      "impactStrength": 0.95
+    },
+    "snare": {
+      "flashStrength": 0.4,
+      "glitchStrength": 0.2,
+      "shakeStrength": 0.3,
+      "chromaticStrength": 0.2
+    },
+    "hihat": {
+      "grainStrength": 0.15,
+      "flickerStrength": 0.1,
+      "glitchStrength": 0.1,
+      "motionStrength": 0.1
+    },
+    "vocal": {
+      "glowStrength": 0.2,
+      "waveStrength": 0.1,
+      "distortionStrength": 0.2
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.85,
+    "attack": 0.02,
+    "release": 0.25,
+    "smoothing": 0.15
+  },
+  "effects": [
+    {
+      "type": "bass_pulse",
+      "enabled": true,
+      "strength": 0.95,
+      "scale": 1.2,
+      "decay": 0.75,
+      "smoothing": 0.1
+    },
+    {
+      "type": "beat_pulse",
+      "enabled": true,
+      "strength": 0.85,
+      "scale": 1.15,
+      "decay": 0.7
+    },
+    {
+      "type": "camera_shake",
+      "enabled": true,
+      "strength": 0.9,
+      "decay": 0.65,
+      "smoothing": 0.08
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.8,
+      "scale": 1.15,
+      "decay": 0.6
+    },
+    {
+      "type": "radial_glow",
+      "enabled": true,
+      "strength": 0.8,
+      "radius": 0.7,
+      "color": "#8a2be2",
+      "decay": 0.7
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.2,
+      "speed": 0.6
+    }
+  ],
+  "camera": {
+    "zoom": 0.5,
+    "shake": 0.9,
+    "rotation": 0.1,
+    "motionBlur": 0.3,
+    "chromaticAberration": 0.15
+  },
+  "overlays": {
+    "vignette": 0.5,
+    "grain": 0.2,
+    "scanlines": 0.05,
+    "dust": 0.1,
+    "lightLeaks": 0.1
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 18000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/ultra_bass_phonk.png"
+}

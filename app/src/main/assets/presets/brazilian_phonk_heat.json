@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "brazilian_phonk_heat",
+  "name": "Brazilian Phonk Heat",
+  "author": "you",
+  "description": "High-energy Brazilian phonk with warm sunset oranges, aggressive drum reactions, and fast rhythmic pulses. Inspired by the intense baile and funk phonk fusion scene.",
+  "category": "phonk",
+  "tags": [
+    "brazilian",
+    "warm",
+    "aggressive",
+    "drum-heavy",
+    "funk"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#0f0805",
+    "primary": "#ff6b35",
+    "secondary": "#f7c59f",
+    "accent": "#ff9f1c"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.2,
+      "glowStrength": 0.6,
+      "shakeStrength": 0.6,
+      "distortionStrength": 0.5
+    },
+    "bass": {
+      "flashStrength": 0.6,
+      "zoomStrength": 0.25,
+      "glowStrength": 0.7,
+      "shakeStrength": 0.5,
+      "pulseStrength": 0.7
+    },
+    "kick": {
+      "flashStrength": 0.7,
+      "zoomStrength": 0.15,
+      "shakeStrength": 0.9,
+      "impactStrength": 0.8
+    },
+    "snare": {
+      "flashStrength": 0.5,
+      "glitchStrength": 0.3,
+      "shakeStrength": 0.4,
+      "chromaticStrength": 0.3
+    },
+    "hihat": {
+      "grainStrength": 0.2,
+      "flickerStrength": 0.15,
+      "glitchStrength": 0.2,
+      "motionStrength": 0.25
+    },
+    "vocal": {
+      "glowStrength": 0.3,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.2
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.8,
+    "attack": 0.02,
+    "release": 0.25,
+    "smoothing": 0.15
+  },
+  "effects": [
+    {
+      "type": "gradient_background",
+      "enabled": true,
+      "speed": 0.12,
+      "opacity": 0.8
+    },
+    {
+      "type": "radial_glow",
+      "enabled": true,
+      "strength": 0.8,
+      "radius": 0.6,
+      "color": "#ff6b35",
+      "decay": 0.7
+    },
+    {
+      "type": "bass_pulse",
+      "enabled": true,
+      "strength": 0.85,
+      "scale": 1.15,
+      "decay": 0.8,
+      "smoothing": 0.15
+    },
+    {
+      "type": "beat_pulse",
+      "enabled": true,
+      "strength": 0.7,
+      "scale": 1.1,
+      "decay": 0.75
+    },
+    {
+      "type": "camera_shake",
+      "enabled": true,
+      "strength": 0.7,
+      "decay": 0.7,
+      "smoothing": 0.1
+    },
+    {
+      "type": "flash",
+      "enabled": true,
+      "strength": 0.6,
+      "decay": 0.6,
+      "color": "#ff6b35"
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.3,
+      "speed": 0.8
+    }
+  ],
+  "camera": {
+    "zoom": 0.4,
+    "shake": 0.7,
+    "rotation": 0.1,
+    "motionBlur": 0.3,
+    "chromaticAberration": 0.2
+  },
+  "overlays": {
+    "vignette": 0.4,
+    "grain": 0.3,
+    "scanlines": 0.1,
+    "dust": 0.15,
+    "lightLeaks": 0.3
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 14000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/brazilian_phonk_heat.png"
+}

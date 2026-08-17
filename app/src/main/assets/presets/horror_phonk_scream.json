@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "horror_phonk_scream",
+  "name": "Horror Phonk Scream",
+  "author": "you",
+  "description": "Dark horror phonk with jump-scare flashes, oppressive grain, deep shadows, and subtle red accents. Feels like a haunted VHS tape found in an abandoned house.",
+  "category": "phonk",
+  "tags": [
+    "horror",
+    "dark",
+    "scary",
+    "vhs",
+    "grain"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#000000",
+    "primary": "#3d0000",
+    "secondary": "#1a0000",
+    "accent": "#ff0000"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.1,
+      "glowStrength": 0.2,
+      "shakeStrength": 0.7,
+      "distortionStrength": 0.5
+    },
+    "bass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.15,
+      "glowStrength": 0.3,
+      "shakeStrength": 0.6,
+      "pulseStrength": 0.5
+    },
+    "kick": {
+      "flashStrength": 0.7,
+      "zoomStrength": 0.1,
+      "shakeStrength": 0.8,
+      "impactStrength": 0.7
+    },
+    "snare": {
+      "flashStrength": 0.6,
+      "glitchStrength": 0.3,
+      "shakeStrength": 0.5,
+      "chromaticStrength": 0.3
+    },
+    "hihat": {
+      "grainStrength": 0.5,
+      "flickerStrength": 0.4,
+      "glitchStrength": 0.3,
+      "motionStrength": 0.1
+    },
+    "vocal": {
+      "glowStrength": 0.2,
+      "waveStrength": 0.3,
+      "distortionStrength": 0.4
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.7,
+    "attack": 0.02,
+    "release": 0.3,
+    "smoothing": 0.2
+  },
+  "effects": [
+    {
+      "type": "VHS_noise",
+      "enabled": true,
+      "strength": 0.6,
+      "speed": 0.4,
+      "amount": 0.5
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.6,
+      "speed": 0.7
+    },
+    {
+      "type": "flash",
+      "enabled": true,
+      "strength": 0.7,
+      "decay": 0.3,
+      "color": "#ff0000"
+    },
+    {
+      "type": "camera_shake",
+      "enabled": true,
+      "strength": 0.7,
+      "decay": 0.7,
+      "smoothing": 0.1
+    },
+    {
+      "type": "vignette",
+      "enabled": true,
+      "opacity": 0.8,
+      "radius": 0.3
+    },
+    {
+      "type": "distortion",
+      "enabled": true,
+      "strength": 0.4,
+      "amount": 0.3,
+      "frequency": 0.2
+    },
+    {
+      "type": "film_burn",
+      "enabled": true,
+      "strength": 0.4,
+      "opacity": 0.3
+    }
+  ],
+  "camera": {
+    "zoom": 0.3,
+    "shake": 0.7,
+    "rotation": 0.08,
+    "motionBlur": 0.2,
+    "chromaticAberration": 0.2
+  },
+  "overlays": {
+    "vignette": 0.8,
+    "grain": 0.6,
+    "scanlines": 0.4,
+    "dust": 0.3,
+    "lightLeaks": 0.05
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 11000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/horror_phonk_scream.png"
+}

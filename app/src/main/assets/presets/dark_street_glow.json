@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "dark_street_glow",
+  "name": "Dark Street Glow",
+  "author": "you",
+  "description": "Moody street phonk with deep bass glow, subtle scanlines, and rain-slick neon reflections.",
+  "category": "phonk",
+  "tags": [
+    "dark",
+    "street",
+    "glow",
+    "moody",
+    "bass-heavy"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "high",
+  "colors": {
+    "background": "#0a0a0f",
+    "primary": "#e63946",
+    "secondary": "#457b9d",
+    "accent": "#a8dadc"
+  },
+  "audioMapping": {
+    "bass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.08,
+      "glowStrength": 0.9,
+      "grainStrength": 0.15
+    },
+    "snare": {
+      "flashStrength": 0.5,
+      "glitchStrength": 0.25,
+      "flickerStrength": 0.15
+    },
+    "hihat": {
+      "grainStrength": 0.3,
+      "flickerStrength": 0.25
+    }
+  },
+  "effects": [
+    {
+      "type": "gradient_background",
+      "enabled": true,
+      "speed": 0.08
+    },
+    {
+      "type": "scanlines",
+      "enabled": true,
+      "opacity": 0.25
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.22
+    },
+    {
+      "type": "vignette",
+      "enabled": true,
+      "opacity": 0.4
+    },
+    {
+      "type": "glow",
+      "enabled": true,
+      "amount": 0.35,
+      "decay": 0.7
+    }
+  ],
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 15000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/dark_street_glow.png"
+}

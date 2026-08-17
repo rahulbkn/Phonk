@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "vhs_phonk_tape",
+  "name": "VHS Phonk Tape",
+  "author": "you",
+  "description": "Authentic VHS degradation with tracking errors, tape hiss, color bleeding, and warm CRT phosphor glow. The visual equivalent of a found tape from a late-night broadcast.",
+  "category": "phonk",
+  "tags": [
+    "vhs",
+    "retro",
+    "lo-fi",
+    "tape",
+    "warm"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#0f0a05",
+    "primary": "#d4a373",
+    "secondary": "#a98467",
+    "accent": "#e9c46a"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.3,
+      "zoomStrength": 0.1,
+      "glowStrength": 0.3,
+      "shakeStrength": 0.4,
+      "distortionStrength": 0.5
+    },
+    "bass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.15,
+      "glowStrength": 0.4,
+      "shakeStrength": 0.4,
+      "pulseStrength": 0.5
+    },
+    "kick": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.1,
+      "shakeStrength": 0.6,
+      "impactStrength": 0.6
+    },
+    "snare": {
+      "flashStrength": 0.4,
+      "glitchStrength": 0.4,
+      "shakeStrength": 0.3,
+      "chromaticStrength": 0.3
+    },
+    "hihat": {
+      "grainStrength": 0.5,
+      "flickerStrength": 0.4,
+      "glitchStrength": 0.3,
+      "motionStrength": 0.15
+    },
+    "vocal": {
+      "glowStrength": 0.2,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.3
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.6,
+    "attack": 0.08,
+    "release": 0.45,
+    "smoothing": 0.3
+  },
+  "effects": [
+    {
+      "type": "VHS_noise",
+      "enabled": true,
+      "strength": 0.8,
+      "speed": 0.5,
+      "amount": 0.6
+    },
+    {
+      "type": "VHS_tracking",
+      "enabled": true,
+      "strength": 0.6,
+      "frequency": 0.4
+    },
+    {
+      "type": "scanlines",
+      "enabled": true,
+      "opacity": 0.5,
+      "density": 1.0
+    },
+    {
+      "type": "film_burn",
+      "enabled": true,
+      "strength": 0.5,
+      "opacity": 0.4
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.5,
+      "speed": 0.6
+    },
+    {
+      "type": "color_shift",
+      "enabled": true,
+      "strength": 0.3,
+      "amount": 0.2,
+      "frequency": 0.1
+    },
+    {
+      "type": "chromatic_aberration",
+      "enabled": true,
+      "amount": 0.3,
+      "smoothing": 0.2
+    }
+  ],
+  "camera": {
+    "zoom": 0.15,
+    "shake": 0.4,
+    "rotation": 0.05,
+    "motionBlur": 0.15,
+    "chromaticAberration": 0.25
+  },
+  "overlays": {
+    "vignette": 0.4,
+    "grain": 0.5,
+    "scanlines": 0.7,
+    "dust": 0.3,
+    "lightLeaks": 0.2
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 11000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/vhs_phonk_tape.png"
+}

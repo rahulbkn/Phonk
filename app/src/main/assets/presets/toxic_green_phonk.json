@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "toxic_green_phonk",
+  "name": "Toxic Green Phonk",
+  "author": "you",
+  "description": "Radioactive green hazard aesthetic with acidic colors, digital corruption, and aggressive distortion. Feels like a contaminated data stream from a toxic waste facility.",
+  "category": "phonk",
+  "tags": [
+    "toxic",
+    "green",
+    "hazard",
+    "acid",
+    "danger"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#000a00",
+    "primary": "#39ff14",
+    "secondary": "#7cfc00",
+    "accent": "#ccff00"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.2,
+      "glowStrength": 0.6,
+      "shakeStrength": 0.5,
+      "distortionStrength": 0.6
+    },
+    "bass": {
+      "flashStrength": 0.6,
+      "zoomStrength": 0.25,
+      "glowStrength": 0.7,
+      "shakeStrength": 0.5,
+      "pulseStrength": 0.7
+    },
+    "kick": {
+      "flashStrength": 0.7,
+      "zoomStrength": 0.15,
+      "shakeStrength": 0.7,
+      "impactStrength": 0.7
+    },
+    "snare": {
+      "flashStrength": 0.5,
+      "glitchStrength": 0.5,
+      "shakeStrength": 0.4,
+      "chromaticStrength": 0.4
+    },
+    "hihat": {
+      "grainStrength": 0.3,
+      "flickerStrength": 0.25,
+      "glitchStrength": 0.35,
+      "motionStrength": 0.2
+    },
+    "vocal": {
+      "glowStrength": 0.3,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.4
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.75,
+    "attack": 0.03,
+    "release": 0.2,
+    "smoothing": 0.15
+  },
+  "effects": [
+    {
+      "type": "digital_noise",
+      "enabled": true,
+      "strength": 0.6,
+      "amount": 0.5,
+      "speed": 0.9
+    },
+    {
+      "type": "glitch_offset",
+      "enabled": true,
+      "strength": 0.6,
+      "offset": 0.05,
+      "decay": 0.5
+    },
+    {
+      "type": "rgb_split",
+      "enabled": true,
+      "strength": 0.5,
+      "offset": 0.04,
+      "decay": 0.4
+    },
+    {
+      "type": "distortion",
+      "enabled": true,
+      "strength": 0.7,
+      "amount": 0.5,
+      "frequency": 0.4
+    },
+    {
+      "type": "neon_glow",
+      "enabled": true,
+      "strength": 0.7,
+      "radius": 0.8,
+      "color": "#39ff14",
+      "decay": 0.7
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.35,
+      "speed": 0.8
+    }
+  ],
+  "camera": {
+    "zoom": 0.35,
+    "shake": 0.6,
+    "rotation": 0.1,
+    "motionBlur": 0.25,
+    "chromaticAberration": 0.4
+  },
+  "overlays": {
+    "vignette": 0.4,
+    "grain": 0.35,
+    "scanlines": 0.2,
+    "dust": 0.2,
+    "lightLeaks": 0.15
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 14000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/toxic_green_phonk.png"
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "retro_phonk_2000s",
+  "name": "Retro Phonk 2000s",
+  "author": "you",
+  "description": "Y2K aesthetic with flip-phone nostalgia, early internet vibes, and bubblegum neon. Combines 2000s pop culture with phonk's dark edge for a uniquely playful retro feel.",
+  "category": "phonk",
+  "tags": [
+    "retro",
+    "2000s",
+    "y2k",
+    "nostalgic",
+    "bubblegum"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#1a0a2e",
+    "primary": "#ff00ff",
+    "secondary": "#00ffff",
+    "accent": "#ff69b4"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.15,
+      "glowStrength": 0.5,
+      "shakeStrength": 0.4,
+      "distortionStrength": 0.3
+    },
+    "bass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.2,
+      "glowStrength": 0.6,
+      "shakeStrength": 0.4,
+      "pulseStrength": 0.6
+    },
+    "kick": {
+      "flashStrength": 0.6,
+      "zoomStrength": 0.1,
+      "shakeStrength": 0.6,
+      "impactStrength": 0.6
+    },
+    "snare": {
+      "flashStrength": 0.4,
+      "glitchStrength": 0.2,
+      "shakeStrength": 0.3,
+      "chromaticStrength": 0.25
+    },
+    "hihat": {
+      "grainStrength": 0.15,
+      "flickerStrength": 0.2,
+      "glitchStrength": 0.1,
+      "motionStrength": 0.2
+    },
+    "vocal": {
+      "glowStrength": 0.3,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.2
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.7,
+    "attack": 0.05,
+    "release": 0.3,
+    "smoothing": 0.2
+  },
+  "effects": [
+    {
+      "type": "neon_glow",
+      "enabled": true,
+      "strength": 0.7,
+      "radius": 0.8,
+      "color": "#ff69b4",
+      "decay": 0.75
+    },
+    {
+      "type": "bass_pulse",
+      "enabled": true,
+      "strength": 0.7,
+      "scale": 1.1,
+      "decay": 0.8,
+      "smoothing": 0.15
+    },
+    {
+      "type": "color_shift",
+      "enabled": true,
+      "strength": 0.4,
+      "amount": 0.2,
+      "frequency": 0.1
+    },
+    {
+      "type": "flash",
+      "enabled": true,
+      "strength": 0.5,
+      "decay": 0.5,
+      "color": "#ff00ff"
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.15,
+      "speed": 0.5
+    },
+    {
+      "type": "light_leak",
+      "enabled": true,
+      "strength": 0.4,
+      "opacity": 0.3
+    }
+  ],
+  "camera": {
+    "zoom": 0.3,
+    "shake": 0.4,
+    "rotation": 0.1,
+    "motionBlur": 0.2,
+    "chromaticAberration": 0.2
+  },
+  "overlays": {
+    "vignette": 0.35,
+    "grain": 0.15,
+    "scanlines": 0.08,
+    "dust": 0.1,
+    "lightLeaks": 0.35
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 13000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/retro_phonk_2000s.png"
+}

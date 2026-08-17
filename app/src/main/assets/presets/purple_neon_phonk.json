@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "purple_neon_phonk",
+  "name": "Purple Neon Phonk",
+  "author": "you",
+  "description": "Rich purple and violet neon aesthetics with soft bloom, deep bass throb, and smooth chromatic shifts. Feels like walking through a dreamy synthwave arcade.",
+  "category": "phonk",
+  "tags": [
+    "purple",
+    "neon",
+    "synthwave",
+    "dreamy",
+    "bloom"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#0a0014",
+    "primary": "#9d4edd",
+    "secondary": "#c77dff",
+    "accent": "#e0aaff"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.15,
+      "glowStrength": 0.7,
+      "shakeStrength": 0.3,
+      "distortionStrength": 0.2
+    },
+    "bass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.2,
+      "glowStrength": 0.8,
+      "shakeStrength": 0.3,
+      "pulseStrength": 0.6
+    },
+    "kick": {
+      "flashStrength": 0.6,
+      "zoomStrength": 0.12,
+      "shakeStrength": 0.5,
+      "impactStrength": 0.6
+    },
+    "snare": {
+      "flashStrength": 0.4,
+      "glitchStrength": 0.15,
+      "shakeStrength": 0.2,
+      "chromaticStrength": 0.25
+    },
+    "hihat": {
+      "grainStrength": 0.15,
+      "flickerStrength": 0.2,
+      "glitchStrength": 0.1,
+      "motionStrength": 0.2
+    },
+    "vocal": {
+      "glowStrength": 0.4,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.15
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.65,
+    "attack": 0.06,
+    "release": 0.4,
+    "smoothing": 0.3
+  },
+  "effects": [
+    {
+      "type": "neon_glow",
+      "enabled": true,
+      "strength": 0.8,
+      "radius": 0.9,
+      "color": "#c77dff",
+      "decay": 0.85
+    },
+    {
+      "type": "bloom",
+      "enabled": true,
+      "strength": 0.7,
+      "radius": 0.7,
+      "threshold": 0.35
+    },
+    {
+      "type": "bass_pulse",
+      "enabled": true,
+      "strength": 0.7,
+      "scale": 1.08,
+      "decay": 0.85,
+      "smoothing": 0.2
+    },
+    {
+      "type": "color_shift",
+      "enabled": true,
+      "strength": 0.3,
+      "amount": 0.15,
+      "frequency": 0.08
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.4,
+      "scale": 1.06,
+      "decay": 0.8
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.12,
+      "speed": 0.4
+    }
+  ],
+  "camera": {
+    "zoom": 0.25,
+    "shake": 0.3,
+    "rotation": 0.06,
+    "motionBlur": 0.15,
+    "chromaticAberration": 0.15
+  },
+  "overlays": {
+    "vignette": 0.35,
+    "grain": 0.12,
+    "scanlines": 0.05,
+    "dust": 0.05,
+    "lightLeaks": 0.3
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 14000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/purple_neon_phonk.png"
+}

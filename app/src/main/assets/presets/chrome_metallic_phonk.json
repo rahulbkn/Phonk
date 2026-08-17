@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "chrome_metallic_phonk",
+  "name": "Chrome Metallic Phonk",
+  "author": "you",
+  "description": "Sleek chrome and metallic surfaces with reflective edge glow, clean pulses, and sharp precision. Feels like driving a luxury vehicle through a cyberpunk showroom.",
+  "category": "phonk",
+  "tags": [
+    "chrome",
+    "metallic",
+    "clean",
+    "luxury",
+    "reflective"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "high",
+  "colors": {
+    "background": "#0a0a0f",
+    "primary": "#c0c0c0",
+    "secondary": "#e8e8e8",
+    "accent": "#ffffff"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.3,
+      "zoomStrength": 0.15,
+      "glowStrength": 0.5,
+      "shakeStrength": 0.2,
+      "distortionStrength": 0.1
+    },
+    "bass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.2,
+      "glowStrength": 0.6,
+      "shakeStrength": 0.2,
+      "pulseStrength": 0.5
+    },
+    "kick": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.1,
+      "shakeStrength": 0.4,
+      "impactStrength": 0.5
+    },
+    "snare": {
+      "flashStrength": 0.3,
+      "glitchStrength": 0.1,
+      "shakeStrength": 0.15,
+      "chromaticStrength": 0.15
+    },
+    "hihat": {
+      "grainStrength": 0.08,
+      "flickerStrength": 0.1,
+      "glitchStrength": 0.05,
+      "motionStrength": 0.1
+    },
+    "vocal": {
+      "glowStrength": 0.3,
+      "waveStrength": 0.1,
+      "distortionStrength": 0.1
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.6,
+    "attack": 0.08,
+    "release": 0.4,
+    "smoothing": 0.3
+  },
+  "effects": [
+    {
+      "type": "edge_glow",
+      "enabled": true,
+      "strength": 0.6,
+      "color": "#ffffff",
+      "decay": 0.85
+    },
+    {
+      "type": "bloom",
+      "enabled": true,
+      "strength": 0.5,
+      "radius": 0.5,
+      "threshold": 0.5
+    },
+    {
+      "type": "bass_pulse",
+      "enabled": true,
+      "strength": 0.6,
+      "scale": 1.06,
+      "decay": 0.9,
+      "smoothing": 0.25
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.4,
+      "scale": 1.05,
+      "decay": 0.85
+    },
+    {
+      "type": "chromatic_aberration",
+      "enabled": true,
+      "amount": 0.1,
+      "smoothing": 0.2
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.1,
+      "speed": 0.3
+    }
+  ],
+  "camera": {
+    "zoom": 0.2,
+    "shake": 0.2,
+    "rotation": 0.04,
+    "motionBlur": 0.1,
+    "chromaticAberration": 0.08
+  },
+  "overlays": {
+    "vignette": 0.3,
+    "grain": 0.1,
+    "scanlines": 0.02,
+    "dust": 0.05,
+    "lightLeaks": 0.15
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 16000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/chrome_metallic_phonk.png"
+}

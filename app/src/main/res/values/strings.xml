@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phonk</string>
+    <string name="editor">Editor</string>
+    <string name="library">Library</string>
+    <string name="export">Export</string>
+    <string name="settings">Settings</string>
+</resources>

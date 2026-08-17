@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "speed_velocity_phonk",
+  "name": "Speed Velocity Phonk",
+  "author": "you",
+  "description": "Maximum velocity with extreme zoom ramps, motion blur streaks, and fast attack effects. Designed for high-speed montages where every cut feels like warp speed.",
+  "category": "phonk",
+  "tags": [
+    "speed",
+    "velocity",
+    "fast",
+    "motion",
+    "warp"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "high",
+  "colors": {
+    "background": "#000000",
+    "primary": "#ff0000",
+    "secondary": "#ff4500",
+    "accent": "#ffa500"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.5,
+      "glowStrength": 0.4,
+      "shakeStrength": 0.4,
+      "distortionStrength": 0.3
+    },
+    "bass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.6,
+      "glowStrength": 0.5,
+      "shakeStrength": 0.4,
+      "pulseStrength": 0.6
+    },
+    "kick": {
+      "flashStrength": 0.6,
+      "zoomStrength": 0.5,
+      "shakeStrength": 0.6,
+      "impactStrength": 0.7
+    },
+    "snare": {
+      "flashStrength": 0.5,
+      "glitchStrength": 0.2,
+      "shakeStrength": 0.3,
+      "chromaticStrength": 0.2
+    },
+    "hihat": {
+      "grainStrength": 0.1,
+      "flickerStrength": 0.1,
+      "glitchStrength": 0.1,
+      "motionStrength": 0.4
+    },
+    "vocal": {
+      "glowStrength": 0.2,
+      "waveStrength": 0.1,
+      "distortionStrength": 0.2
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.8,
+    "attack": 0.01,
+    "release": 0.1,
+    "smoothing": 0.08
+  },
+  "effects": [
+    {
+      "type": "speed_ramp",
+      "enabled": true,
+      "strength": 0.9,
+      "duration": 0.1
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.9,
+      "scale": 1.25,
+      "decay": 0.4
+    },
+    {
+      "type": "motion_blur",
+      "enabled": true,
+      "strength": 0.8,
+      "smoothing": 0.1
+    },
+    {
+      "type": "radial_blur",
+      "enabled": true,
+      "strength": 0.6,
+      "radius": 0.8,
+      "smoothing": 0.1
+    },
+    {
+      "type": "flash",
+      "enabled": true,
+      "strength": 0.6,
+      "decay": 0.3,
+      "color": "#ff4500"
+    },
+    {
+      "type": "camera_shake",
+      "enabled": true,
+      "strength": 0.6,
+      "decay": 0.4,
+      "smoothing": 0.05
+    }
+  ],
+  "camera": {
+    "zoom": 0.6,
+    "shake": 0.6,
+    "rotation": 0.1,
+    "motionBlur": 0.8,
+    "chromaticAberration": 0.2
+  },
+  "overlays": {
+    "vignette": 0.2,
+    "grain": 0.1,
+    "scanlines": 0.05,
+    "dust": 0.05,
+    "lightLeaks": 0.1
+  },
+  "exportHints": {
+    "fps": 60,
+    "bitrate": 20000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/speed_velocity_phonk.png"
+}

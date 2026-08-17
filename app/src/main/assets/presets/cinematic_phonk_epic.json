@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "cinematic_phonk_epic",
+  "name": "Cinematic Phonk Epic",
+  "author": "you",
+  "description": "Film-grade cinematic phonk with letterbox bars, slow-motion motion blur, and grand orchestral-style pulses. Feels like the trailer for a blockbuster film set in a neon-drenched future.",
+  "category": "phonk",
+  "tags": [
+    "cinematic",
+    "epic",
+    "film",
+    "slow-motion",
+    "grand"
+  ],
+  "defaultAspectRatio": "16:9",
+  "defaultQualityProfile": "high",
+  "colors": {
+    "background": "#000000",
+    "primary": "#1a1a2e",
+    "secondary": "#16213e",
+    "accent": "#e94560"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.3,
+      "zoomStrength": 0.2,
+      "glowStrength": 0.5,
+      "shakeStrength": 0.3,
+      "distortionStrength": 0.2
+    },
+    "bass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.25,
+      "glowStrength": 0.6,
+      "shakeStrength": 0.3,
+      "pulseStrength": 0.5
+    },
+    "kick": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.15,
+      "shakeStrength": 0.5,
+      "impactStrength": 0.6
+    },
+    "snare": {
+      "flashStrength": 0.3,
+      "glitchStrength": 0.1,
+      "shakeStrength": 0.2,
+      "chromaticStrength": 0.15
+    },
+    "hihat": {
+      "grainStrength": 0.08,
+      "flickerStrength": 0.08,
+      "glitchStrength": 0.05,
+      "motionStrength": 0.1
+    },
+    "vocal": {
+      "glowStrength": 0.3,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.1
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.6,
+    "attack": 0.15,
+    "release": 0.6,
+    "smoothing": 0.4
+  },
+  "effects": [
+    {
+      "type": "motion_blur",
+      "enabled": true,
+      "strength": 0.5,
+      "smoothing": 0.3
+    },
+    {
+      "type": "bass_pulse",
+      "enabled": true,
+      "strength": 0.7,
+      "scale": 1.1,
+      "decay": 0.85,
+      "smoothing": 0.25
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.5,
+      "scale": 1.08,
+      "decay": 0.8
+    },
+    {
+      "type": "bloom",
+      "enabled": true,
+      "strength": 0.5,
+      "radius": 0.6,
+      "threshold": 0.4
+    },
+    {
+      "type": "vignette",
+      "enabled": true,
+      "opacity": 0.5,
+      "radius": 0.6
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.12,
+      "speed": 0.4
+    }
+  ],
+  "camera": {
+    "zoom": 0.2,
+    "shake": 0.25,
+    "rotation": 0.03,
+    "motionBlur": 0.5,
+    "chromaticAberration": 0.1
+  },
+  "overlays": {
+    "vignette": 0.5,
+    "grain": 0.12,
+    "scanlines": 0.02,
+    "dust": 0.08,
+    "lightLeaks": 0.15
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 20000000,
+    "width": 1920,
+    "height": 1080
+  },
+  "thumbnail": "presets/thumbnails/cinematic_phonk_epic.png"
+}

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "anime_phonk_shonen",
+  "name": "Anime Phonk Shonen",
+  "author": "you",
+  "description": "High-impact anime fight-scene energy with speed lines, impact frames, and explosive flash reactions. Channel your inner protagonist with every beat drop.",
+  "category": "phonk",
+  "tags": [
+    "anime",
+    "shonen",
+    "speed",
+    "impact",
+    "explosive"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#000000",
+    "primary": "#ff4500",
+    "secondary": "#ff8c00",
+    "accent": "#ffff00"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.3,
+      "glowStrength": 0.5,
+      "shakeStrength": 0.5,
+      "distortionStrength": 0.3
+    },
+    "bass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.35,
+      "glowStrength": 0.6,
+      "shakeStrength": 0.5,
+      "pulseStrength": 0.6
+    },
+    "kick": {
+      "flashStrength": 0.7,
+      "zoomStrength": 0.3,
+      "shakeStrength": 0.8,
+      "impactStrength": 0.9
+    },
+    "snare": {
+      "flashStrength": 0.6,
+      "glitchStrength": 0.2,
+      "shakeStrength": 0.5,
+      "chromaticStrength": 0.3
+    },
+    "hihat": {
+      "grainStrength": 0.2,
+      "flickerStrength": 0.2,
+      "glitchStrength": 0.15,
+      "motionStrength": 0.3
+    },
+    "vocal": {
+      "glowStrength": 0.3,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.2
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.8,
+    "attack": 0.01,
+    "release": 0.15,
+    "smoothing": 0.1
+  },
+  "effects": [
+    {
+      "type": "speed_ramp",
+      "enabled": true,
+      "strength": 0.8,
+      "duration": 0.15
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.8,
+      "scale": 1.2,
+      "decay": 0.5
+    },
+    {
+      "type": "flash",
+      "enabled": true,
+      "strength": 0.8,
+      "decay": 0.3,
+      "color": "#ffffff"
+    },
+    {
+      "type": "camera_shake",
+      "enabled": true,
+      "strength": 0.8,
+      "decay": 0.5,
+      "smoothing": 0.05
+    },
+    {
+      "type": "radial_blur",
+      "enabled": true,
+      "strength": 0.6,
+      "radius": 0.7,
+      "smoothing": 0.1
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.2,
+      "speed": 0.8
+    }
+  ],
+  "camera": {
+    "zoom": 0.5,
+    "shake": 0.8,
+    "rotation": 0.15,
+    "motionBlur": 0.5,
+    "chromaticAberration": 0.3
+  },
+  "overlays": {
+    "vignette": 0.3,
+    "grain": 0.2,
+    "scanlines": 0.1,
+    "dust": 0.1,
+    "lightLeaks": 0.2
+  },
+  "exportHints": {
+    "fps": 60,
+    "bitrate": 20000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/anime_phonk_shonen.png"
+}

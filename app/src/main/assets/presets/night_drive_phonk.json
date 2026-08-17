@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "night_drive_phonk",
+  "name": "Night Drive Phonk",
+  "author": "you",
+  "description": "Synthwave night drive with endless highway visuals, slow chromatic shifts, and warm sunset-purple gradients. The soundtrack for a 2am cruise through the city.",
+  "category": "phonk",
+  "tags": [
+    "night-drive",
+    "synthwave",
+    "cruise",
+    "sunset",
+    "smooth"
+  ],
+  "defaultAspectRatio": "16:9",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#0a001a",
+    "primary": "#ff6b6b",
+    "secondary": "#4ecdc4",
+    "accent": "#ffe66d"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.3,
+      "zoomStrength": 0.2,
+      "glowStrength": 0.6,
+      "shakeStrength": 0.2,
+      "distortionStrength": 0.15
+    },
+    "bass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.25,
+      "glowStrength": 0.7,
+      "shakeStrength": 0.2,
+      "pulseStrength": 0.5
+    },
+    "kick": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.15,
+      "shakeStrength": 0.4,
+      "impactStrength": 0.5
+    },
+    "snare": {
+      "flashStrength": 0.4,
+      "glitchStrength": 0.1,
+      "shakeStrength": 0.2,
+      "chromaticStrength": 0.15
+    },
+    "hihat": {
+      "grainStrength": 0.1,
+      "flickerStrength": 0.1,
+      "glitchStrength": 0.05,
+      "motionStrength": 0.2
+    },
+    "vocal": {
+      "glowStrength": 0.3,
+      "waveStrength": 0.2,
+      "distortionStrength": 0.1
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.6,
+    "attack": 0.1,
+    "release": 0.45,
+    "smoothing": 0.35
+  },
+  "effects": [
+    {
+      "type": "gradient_background",
+      "enabled": true,
+      "speed": 0.05,
+      "opacity": 0.8
+    },
+    {
+      "type": "neon_glow",
+      "enabled": true,
+      "strength": 0.6,
+      "radius": 0.8,
+      "color": "#ff6b6b",
+      "decay": 0.8
+    },
+    {
+      "type": "color_shift",
+      "enabled": true,
+      "strength": 0.2,
+      "amount": 0.1,
+      "frequency": 0.05
+    },
+    {
+      "type": "zoom_punch",
+      "enabled": true,
+      "strength": 0.4,
+      "scale": 1.06,
+      "decay": 0.85
+    },
+    {
+      "type": "motion_blur",
+      "enabled": true,
+      "strength": 0.35,
+      "smoothing": 0.25
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.1,
+      "speed": 0.3
+    }
+  ],
+  "camera": {
+    "zoom": 0.25,
+    "shake": 0.2,
+    "rotation": 0.05,
+    "motionBlur": 0.35,
+    "chromaticAberration": 0.1
+  },
+  "overlays": {
+    "vignette": 0.4,
+    "grain": 0.1,
+    "scanlines": 0.03,
+    "dust": 0.05,
+    "lightLeaks": 0.25
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 15000000,
+    "width": 1920,
+    "height": 1080
+  },
+  "thumbnail": "presets/thumbnails/night_drive_phonk.png"
+}

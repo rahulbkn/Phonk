@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "old_school_phonk_2005",
+  "name": "Old-School Phonk 2005",
+  "author": "you",
+  "description": "Raw Myspace-era phonk with flip-phone nostalgia, early internet compression artifacts, and unpolished grit. Feels like a lost album found on a burned CD.",
+  "category": "phonk",
+  "tags": [
+    "old-school",
+    "2005",
+    "myspace",
+    "raw",
+    "nostalgic"
+  ],
+  "defaultAspectRatio": "9:16",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#0a0a0a",
+    "primary": "#c0c0c0",
+    "secondary": "#808080",
+    "accent": "#00ff00"
+  },
+  "audioMapping": {
+    "subBass": {
+      "flashStrength": 0.4,
+      "zoomStrength": 0.1,
+      "glowStrength": 0.3,
+      "shakeStrength": 0.5,
+      "distortionStrength": 0.6
+    },
+    "bass": {
+      "flashStrength": 0.5,
+      "zoomStrength": 0.15,
+      "glowStrength": 0.4,
+      "shakeStrength": 0.5,
+      "pulseStrength": 0.5
+    },
+    "kick": {
+      "flashStrength": 0.6,
+      "zoomStrength": 0.1,
+      "shakeStrength": 0.7,
+      "impactStrength": 0.6
+    },
+    "snare": {
+      "flashStrength": 0.4,
+      "glitchStrength": 0.5,
+      "shakeStrength": 0.4,
+      "chromaticStrength": 0.4
+    },
+    "hihat": {
+      "grainStrength": 0.5,
+      "flickerStrength": 0.4,
+      "glitchStrength": 0.4,
+      "motionStrength": 0.15
+    },
+    "vocal": {
+      "glowStrength": 0.15,
+      "waveStrength": 0.15,
+      "distortionStrength": 0.3
+    }
+  },
+  "beatSync": {
+    "enabled": true,
+    "sensitivity": 0.7,
+    "attack": 0.06,
+    "release": 0.35,
+    "smoothing": 0.2
+  },
+  "effects": [
+    {
+      "type": "VHS_noise",
+      "enabled": true,
+      "strength": 0.6,
+      "speed": 0.5,
+      "amount": 0.5
+    },
+    {
+      "type": "film_burn",
+      "enabled": true,
+      "strength": 0.5,
+      "opacity": 0.4
+    },
+    {
+      "type": "scanlines",
+      "enabled": true,
+      "opacity": 0.5,
+      "density": 0.9
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.5,
+      "speed": 0.7
+    },
+    {
+      "type": "distortion",
+      "enabled": true,
+      "strength": 0.5,
+      "amount": 0.4,
+      "frequency": 0.3
+    },
+    {
+      "type": "glitch_offset",
+      "enabled": true,
+      "strength": 0.4,
+      "offset": 0.03
+    }
+  ],
+  "camera": {
+    "zoom": 0.15,
+    "shake": 0.5,
+    "rotation": 0.05,
+    "motionBlur": 0.15,
+    "chromaticAberration": 0.2
+  },
+  "overlays": {
+    "vignette": 0.5,
+    "grain": 0.5,
+    "scanlines": 0.6,
+    "dust": 0.3,
+    "lightLeaks": 0.15
+  },
+  "exportHints": {
+    "fps": 30,
+    "bitrate": 10000000,
+    "width": 1080,
+    "height": 1920
+  },
+  "thumbnail": "presets/thumbnails/old_school_phonk_2005.png"
+}

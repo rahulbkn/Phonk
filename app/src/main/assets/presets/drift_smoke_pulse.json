@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "drift_smoke_pulse",
+  "name": "Drift Smoke Pulse",
+  "author": "you",
+  "description": "Late-night drift phonk with smoke trails, rhythmic pulse zoom, and vapor-wave color grading.",
+  "category": "phonk",
+  "tags": [
+    "drift",
+    "smoke",
+    "pulse",
+    "vaporwave",
+    "late-night"
+  ],
+  "defaultAspectRatio": "16:9",
+  "defaultQualityProfile": "standard",
+  "colors": {
+    "background": "#0d0d15",
+    "primary": "#ff6b6b",
+    "secondary": "#c44569",
+    "accent": "#f8b500"
+  },
+  "audioMapping": {
+    "bass": {
+      "zoomStrength": 0.25,
+      "glowStrength": 0.6,
+      "glitchStrength": 0.15
+    },
+    "snare": {
+      "flashStrength": 0.7,
+      "glitchStrength": 0.45,
+      "flickerStrength": 0.2
+    },
+    "hihat": {
+      "grainStrength": 0.35,
+      "flickerStrength": 0.3
+    }
+  },
+  "effects": [
+    {
+      "type": "gradient_background",
+      "enabled": true,
+      "speed": 0.12
+    },
+    {
+      "type": "smoke",
+      "enabled": true,
+      "opacity": 0.4,
+      "speed": 0.2
+    },
+    {
+      "type": "pulse_zoom",
+      "enabled": true,
+      "amount": 0.15,
+      "decay": 0.8
+    },
+    {
+      "type": "grain",
+      "enabled": true,
+      "amount": 0.15
+    },
+    {
+      "type": "chromatic_aberration",
+      "enabled": true,
+      "amount": 0.18
+    },
+    {
+      "type": "flash",
+      "enabled": true,
+      "decay": 0.75
+    }
+  ],
+  "exportHints": {
+    "fps": 60,
+    "bitrate": 20000000,
+    "width": 1920,
+    "height": 1080
+  },
+  "thumbnail": "presets/thumbnails/drift_smoke_pulse.png"
+}
